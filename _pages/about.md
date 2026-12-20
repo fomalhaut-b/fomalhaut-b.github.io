@@ -32,6 +32,18 @@ I like to think about problems at the intersection of algorithms and machine lea
 
 Feel free to email me at firstname.lastname@wisc.edu.
 
+## News
+{: style="scroll-margin-top: 5rem;"}
+
+<dl style="display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1rem; margin-bottom: 1.5rem;">
+  <dt style="font-weight: 500;"><time datetime="2026-12">Dec 2026</time></dt>
+  <dd style="margin: 0;">Our paper <a href="https://arxiv.org/abs/2606.23655">Dynamic Estimation of Slowly Varying Sequences</a> was accepted at ICLR 2027.</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-11">Nov 2026</time></dt>
+  <dd style="margin: 0;">I passed my qualifying exam!</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-07">Jul 2026</time></dt>
+  <dd style="margin: 0;">I presented our paper <a href="https://arxiv.org/abs/2606.18520">Compact Geometric Representations of Hierarchies</a> at COLT 2026.</dd>
+</dl>
+
 ## Selected Publications
 
 1. **Dynamic Estimation of Slowly Varying Sequences** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICLR 2027]</span>
