@@ -7,23 +7,21 @@ nav: true
 nav_order: 1
 ---
 
-## Preprints
+## Selected Publications
 
-1. **Dynamic Estimation of Slowly Varying Sequences** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
+1. **Dynamic Estimation of Slowly Varying Sequences** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICLR 2027]</span>
 
    <u>Prashant Gokhale</u>, <a href="https://pages.cs.wisc.edu/~khodak/" style="color: inherit; text-decoration: none;">Mikhail Khodak</a>, and <a href="https://sandeepsilwal.com/" style="color: inherit; text-decoration: none;">Sandeep Silwal</a>
 
-   [[arXiv](https://arxiv.org/abs/2606.23655)]
+   [[arXiv](https://arxiv.org/abs/2606.23655)] [[Conference](https://iclr.cc/Conferences/2027)]
 
-## Selected Publications
-
-1. **Compact Geometric Representations of Hierarchies** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[COLT 2026]</span>
+2. **Compact Geometric Representations of Hierarchies** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[COLT 2026]</span>
 
    <u>Prashant Gokhale</u>, <a href="https://people.csail.mit.edu/indyk/" style="color: inherit; text-decoration: none;">Piotr Indyk</a>, Yuhao Liu, <a href="https://sandeepsilwal.com/" style="color: inherit; text-decoration: none;">Sandeep Silwal</a>, Tony Wang, and Haike Xu
 
    [[arXiv](https://arxiv.org/abs/2606.18520)] [[Conference](https://learningtheory.org/colt2026/accepted.html)]
 
-2. **Adversarially Robust Approximate Furthest Neighbor** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICML 2026]</span>
+3. **Adversarially Robust Approximate Furthest Neighbor** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICML 2026]</span>
 
    Kiarash Banihashem, Jeff Giliberti, <u>Prashant Gokhale</u>, Samira Goudarzi, <a href="https://www.cs.umd.edu/~hajiagha/" style="color: inherit; text-decoration: none;">MohammadTaghi Hajiaghayi</a>, Yuhao Liu, Morteza Monemizadeh, and <a href="https://sandeepsilwal.com/" style="color: inherit; text-decoration: none;">Sandeep Silwal</a>
 
