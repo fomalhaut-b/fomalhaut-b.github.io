@@ -27,6 +27,20 @@ nav_order: 1
 
    [[arXiv](https://arxiv.org/abs/2605.16618)] [[Conference](https://icml.cc/virtual/2026/poster/65401)]
 
+## AI-assisted mathematics
+
+1. **Error Term Estimates for Sets of Remainders** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
+
+   <a href="https://scholar.google.com/citations?user=eKvGLrgAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Omkar Baraskar</a>, <u>Prashant Gokhale</u>, <a href="https://sarvu78.github.io/sarvagya-jain-website/" style="color: inherit; text-decoration: none;">Sarvagya Jain</a>, and <a href="https://scholar.google.com/citations?user=PZGyO9UAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Adam Kieżun</a>
+
+   [[arXiv](https://arxiv.org/abs/2610.04993)]
+
+2. **Asymptotic Behavior of Iterated Sets of Remainders** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
+
+   <a href="https://scholar.google.com/citations?user=eKvGLrgAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Omkar Baraskar</a>, <u>Prashant Gokhale</u>, <a href="https://sarvu78.github.io/sarvagya-jain-website/" style="color: inherit; text-decoration: none;">Sarvagya Jain</a>, and <a href="https://scholar.google.com/citations?user=PZGyO9UAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Adam Kieżun</a>
+
+   [[arXiv](https://arxiv.org/abs/2609.24412)]
+
 ## Other Publications
 
 1. **Using Ray-Shooting Queries for Sublinear Algorithms for Dominating Sets in RDV Graphs** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[SOFSEM 2026]</span>
