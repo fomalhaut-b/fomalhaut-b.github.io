@@ -27,7 +27,7 @@ latest_posts:
 <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}?v=2">
 <script type="module" src="{{ '/assets/js/homepage.js' | relative_url }}"></script>
 
-I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/). Feel free to email me at firstname.lastname@wisc.edu.
+I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/). Feel free to email me at [prashant.gokhale@wisc.edu](mailto:prashant.gokhale@wisc.edu).
 
 **I’m interested in understanding large language models (LLMs) and, more broadly, modern machine learning.** I have a soft spot for problems involving embeddings or geometry and for those with an algorithmic flavour.
 {: .research-interests}
