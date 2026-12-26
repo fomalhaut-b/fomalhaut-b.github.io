@@ -40,7 +40,7 @@ That was fun, and it convinced me that as models get better at proving theorems,
 
 I’ve been lucky to work with some wonderful collaborators who’ve taught me a great deal about how to do research and helped shape my taste in problems.
 
-Before coming to Madison, I completed a research master's in Computer Science at the [University of Waterloo](https://uwaterloo.ca/) and studied mathematics at the [Indian Institute of Science, Bangalore](https://iisc.ac.in/).
+Before coming to Madison, I completed a research master's in Computer Science at the [University of Waterloo](https://uwaterloo.ca/) and studied mathematics as an undergrad at the [Indian Institute of Science, Bangalore](https://iisc.ac.in/).
 
 **I am actively looking for Summer 2027 internships.**
 {: .internship-notice}
