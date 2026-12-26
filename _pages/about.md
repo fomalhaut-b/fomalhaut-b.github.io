@@ -89,6 +89,7 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
    <a href="https://scholar.google.com/citations?user=eKvGLrgAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Omkar Baraskar</a>, <u>Prashant Gokhale</u>, <a href="https://sarvu78.github.io/sarvagya-jain-website/" style="color: inherit; text-decoration: none;">Sarvagya Jain</a>, and <a href="https://scholar.google.com/citations?user=PZGyO9UAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Adam Kieżun</a>
 
    [[arXiv](https://arxiv.org/abs/2609.24412)]
+{: start="4"}
 
 ## Other Publications
 
@@ -111,5 +112,6 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
    <u>Prashant Gokhale</u>, Mark Keil, and Debajyoti Mondal
 
    [[arXiv](https://arxiv.org/abs/2209.13024)] [[Conference](https://link.springer.com/book/10.1007/978-3-031-27051-2)]
+{: start="6"}
 
 <small>Author ordering is alphabetical by last name unless stated otherwise.</small>
