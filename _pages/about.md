@@ -37,7 +37,7 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
 
 <dl style="display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1rem; margin-bottom: 1.5rem;">
   <dt style="font-weight: 500;"><time datetime="2026-12">Dec 2026</time></dt>
-  <dd style="margin: 0;">ICLR 2027 accepted our paper on <a href="https://arxiv.org/abs/2606.23655">estimating slowly varying sequences</a>.</dd>
+  <dd style="margin: 0;"><a href="https://arxiv.org/abs/2606.23655">Dynamic Estimation of Slowly Varying Sequences</a> <span style="white-space: nowrap;">accepted at ICLR 2027.</span></dd>
   <dt style="font-weight: 500;"><time datetime="2026-11">Nov 2026</time></dt>
   <dd style="margin: 0;">I passed my qualifying exam!</dd>
   <dt style="font-weight: 500;"><time datetime="2026-08">Aug 2026</time></dt>
@@ -48,9 +48,9 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
   <dt style="font-weight: 500;"><time datetime="2026-06">Jun 2026</time></dt>
   <dd style="margin: 0;">I presented a poster at <a href="https://www.midwest-ml.org/2026/">MMLS 2026</a> and received a travel award.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-05">May 2026</time></dt>
-  <dd style="margin: 0;">COLT 2026 accepted our paper on <a href="https://arxiv.org/abs/2606.18520">the geometry of hierarchies</a>.</dd>
+  <dd style="margin: 0;"><a href="https://arxiv.org/abs/2606.18520">Compact Geometric Representations of Hierarchies</a> <span style="white-space: nowrap;">accepted at COLT 2026.</span></dd>
   <dt style="font-weight: 500;"><time datetime="2026-04">Apr 2026</time></dt>
-  <dd style="margin: 0;">ICML 2026 accepted our paper on <a href="https://arxiv.org/abs/2605.16618">robust furthest neighbor search</a>.</dd>
+  <dd style="margin: 0;"><a href="https://arxiv.org/abs/2605.16618">Adversarially Robust Approximate Furthest Neighbor</a> <span style="white-space: nowrap;">accepted at ICML 2026.</span></dd>
   <dd style="margin: 0; grid-column: 2;">I received the Summer Fellowship for first-year graduate students.</dd>
   <dt style="font-weight: 500;"><time datetime="2025-08">Aug 2025</time></dt>
   <dd style="margin: 0;">I received the First Year CS Department Scholarship at UW–Madison.</dd>
