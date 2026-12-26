@@ -1,0 +1,21 @@
+---
+layout: none
+permalink: /publications/
+sitemap: false
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Publications | {{ site.title }}</title>
+    <link rel="canonical" href="{{ '/' | absolute_url }}">
+    <script>
+      location.replace("{{ '/' | relative_url }}" + (location.hash || "#publications"));
+    </script>
+    <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}#publications">
+  </head>
+  <body>
+    <a href="{{ '/' | relative_url }}#publications">View publications on the homepage</a>
+  </body>
+</html>

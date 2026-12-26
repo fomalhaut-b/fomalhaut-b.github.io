@@ -24,6 +24,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
+<script type="module" src="{{ '/assets/js/homepage.js' | relative_url }}"></script>
+
 I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/).
 
 Previously, I completed a research master's in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), and I was a math undergraduate at the [Indian Institute of Science, Bangalore](https://iisc.ac.in/).
@@ -56,21 +59,25 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
   <dd style="margin: 0;">I received the First Year CS Department Scholarship at UW–Madison.</dd>
 </dl>
 
-## Selected Publications
+<section id="publications" markdown="1">
+<div class="publication-heading">
+  <h2 id="selected-publications" aria-live="polite">Selected Publications</h2>
+  <button id="publication-view" type="button" aria-controls="publications" hidden>All publications</button>
+</div>
 
-1. **Dynamic Estimation of Slowly Varying Sequences** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICLR 2027]</span>
+1. {: data-published="2027-04"}**Dynamic Estimation of Slowly Varying Sequences** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICLR 2027]</span>
 
    <u>Prashant Gokhale</u>, <a href="https://pages.cs.wisc.edu/~khodak/" style="color: inherit; text-decoration: none;">Mikhail Khodak</a>, and <a href="https://sandeepsilwal.com/" style="color: inherit; text-decoration: none;">Sandeep Silwal</a>
 
    [[arXiv](https://arxiv.org/abs/2606.23655)] [[Conference](https://iclr.cc/Conferences/2027)]
 
-2. **Compact Geometric Representations of Hierarchies** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[COLT 2026]</span>
+2. {: data-published="2026-06"}**Compact Geometric Representations of Hierarchies** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[COLT 2026]</span>
 
    <u>Prashant Gokhale</u>, <a href="https://people.csail.mit.edu/indyk/" style="color: inherit; text-decoration: none;">Piotr Indyk</a>, Yuhao Liu, <a href="https://sandeepsilwal.com/" style="color: inherit; text-decoration: none;">Sandeep Silwal</a>, Tony Wang, and Haike Xu
 
    [[arXiv](https://arxiv.org/abs/2606.18520)] [[Conference](https://learningtheory.org/colt2026/accepted.html)]
 
-3. **Adversarially Robust Approximate Furthest Neighbor** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICML 2026]</span>
+3. {: data-published="2026-07"}**Adversarially Robust Approximate Furthest Neighbor** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[ICML 2026]</span>
 
    Kiarash Banihashem, Jeff Giliberti, <u>Prashant Gokhale</u>, Samira Goudarzi, <a href="https://www.cs.umd.edu/~hajiagha/" style="color: inherit; text-decoration: none;">MohammadTaghi Hajiaghayi</a>, Yuhao Liu, Morteza Monemizadeh, and <a href="https://sandeepsilwal.com/" style="color: inherit; text-decoration: none;">Sandeep Silwal</a>
 
@@ -78,13 +85,13 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
 
 ## AI-assisted mathematics
 
-1. **Error Term Estimates for Sets of Remainders** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
+1. {: data-published="2026-10"}**Error Term Estimates for Sets of Remainders** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
 
    <a href="https://scholar.google.com/citations?user=eKvGLrgAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Omkar Baraskar</a>, <u>Prashant Gokhale</u>, <a href="https://sarvu78.github.io/sarvagya-jain-website/" style="color: inherit; text-decoration: none;">Sarvagya Jain</a>, and <a href="https://scholar.google.com/citations?user=PZGyO9UAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Adam Kieżun</a>
 
    [[arXiv](https://arxiv.org/abs/2610.04993)]
 
-2. **Asymptotic Behavior of Iterated Sets of Remainders** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
+2. {: data-published="2026-09"}**Asymptotic Behavior of Iterated Sets of Remainders** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[Preprint 2026]</span>
 
    <a href="https://scholar.google.com/citations?user=eKvGLrgAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Omkar Baraskar</a>, <u>Prashant Gokhale</u>, <a href="https://sarvu78.github.io/sarvagya-jain-website/" style="color: inherit; text-decoration: none;">Sarvagya Jain</a>, and <a href="https://scholar.google.com/citations?user=PZGyO9UAAAAJ&amp;hl=en" style="color: inherit; text-decoration: none;">Adam Kieżun</a>
 
@@ -93,13 +100,13 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
 
 ## Other Publications
 
-1. **Using Ray-Shooting Queries for Sublinear Algorithms for Dominating Sets in RDV Graphs** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[SOFSEM 2026]</span>
+1. {: data-published="2026-01"}**Using Ray-Shooting Queries for Sublinear Algorithms for Dominating Sets in RDV Graphs** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[SOFSEM 2026]</span>
 
    <a href="https://cs.uwaterloo.ca/~biedl/" style="color: inherit; text-decoration: none;">Therese Biedl</a> and <u>Prashant Gokhale</u>
 
    [[arXiv](https://arxiv.org/abs/2601.04626)] [[Conference](https://sofsem.uj.edu.pl/)]
 
-2. **Finding Maximum Matchings in RDV Graphs Efficiently** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[CCCG 2024 / CGT 2025]</span>
+2. {: data-published="2025"}**Finding Maximum Matchings in RDV Graphs Efficiently** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[CCCG 2024 / CGT 2025]</span>
 
    <a href="https://cs.uwaterloo.ca/~biedl/" style="color: inherit; text-decoration: none;">Therese Biedl</a> and <u>Prashant Gokhale</u>
 
@@ -107,11 +114,13 @@ I am actively looking for **Summer 2027 internships**. Feel free to email me at 
 
    [[arXiv](https://arxiv.org/abs/2406.03632)] [[Journal](https://doi.org/10.57717/cgt.v5i2.72)]
 
-3. **Improved and Generalized Algorithms for Burning a Planar Point Set** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[WALCOM 2023]</span>
+3. {: data-published="2023"}**Improved and Generalized Algorithms for Burning a Planar Point Set** <span style="color: var(--global-theme-color); font-weight: 600; white-space: nowrap;">[WALCOM 2023]</span>
 
    <u>Prashant Gokhale</u>, Mark Keil, and Debajyoti Mondal
 
    [[arXiv](https://arxiv.org/abs/2209.13024)] [[Conference](https://link.springer.com/book/10.1007/978-3-031-27051-2)]
 {: start="6"}
+
+</section>
 
 <small>Author ordering is alphabetical by last name unless stated otherwise.</small>
