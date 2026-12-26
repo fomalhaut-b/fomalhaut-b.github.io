@@ -1,0 +1,60 @@
+#navbar {
+  display: none;
+}
+
+body.fixed-top-nav {
+  padding-top: 0;
+}
+
+.post-header,
+.publication-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.post-header .desc:empty {
+  display: none;
+}
+
+.post-header .post-title,
+.publication-heading h2 {
+  margin: 0;
+}
+
+.post-header #light-toggle {
+  transform: none;
+  flex-shrink: 0;
+}
+
+.publication-heading {
+  flex-wrap: wrap;
+}
+
+#publication-view {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--global-theme-color);
+  padding: 0.4rem 0.75rem;
+  font: inherit;
+  font-size: 0.93rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#publication-view:hover,
+#publication-view:focus-visible {
+  border-color: currentColor;
+}
+
+#publications,
+#publications h2 {
+  scroll-margin-top: 1rem;
+}
+
+#publications [hidden] {
+  display: none;
+}
