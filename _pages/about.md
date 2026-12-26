@@ -24,24 +24,36 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a first-year PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/).
+I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/).
 
 Previously, I completed a research master's in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), and I was a math undergraduate at the [Indian Institute of Science, Bangalore](https://iisc.ac.in/).
 
 I like to think about problems at the intersection of algorithms and machine learning.
 
-Feel free to email me at firstname.lastname@wisc.edu.
+I am actively looking for **Summer 2027 internships**. Feel free to email me at firstname.lastname@wisc.edu.
 
 ## News
 {: style="scroll-margin-top: 5rem;"}
 
 <dl style="display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1rem; margin-bottom: 1.5rem;">
   <dt style="font-weight: 500;"><time datetime="2026-12">Dec 2026</time></dt>
-  <dd style="margin: 0;">Our paper <a href="https://arxiv.org/abs/2606.23655">Dynamic Estimation of Slowly Varying Sequences</a> was accepted at ICLR 2027.</dd>
+  <dd style="margin: 0;">ICLR 2027 accepted our paper on <a href="https://arxiv.org/abs/2606.23655">estimating slowly varying sequences</a>.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-11">Nov 2026</time></dt>
   <dd style="margin: 0;">I passed my qualifying exam!</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-08">Aug 2026</time></dt>
+  <dd style="margin: 0;">I attended the <a href="https://dravy.ttic.edu/lamp26.html">LAMP workshop on ML-assisted theory</a> at TTIC.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-07">Jul 2026</time></dt>
-  <dd style="margin: 0;">I presented our paper <a href="https://arxiv.org/abs/2606.18520">Compact Geometric Representations of Hierarchies</a> at COLT 2026.</dd>
+  <dd style="margin: 0;">I attended TTIC’s <a href="https://sandeepsilwal.com/SublinearDP">workshop on differential privacy and sublinear algorithms</a>.</dd>
+  <dd style="margin: 0; grid-column: 2;">I gave a talk at <a href="https://learningtheory.org/colt2026/program.html">COLT 2026</a> in San Diego.</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-06">Jun 2026</time></dt>
+  <dd style="margin: 0;">I presented a poster at <a href="https://www.midwest-ml.org/2026/">MMLS 2026</a> and received a travel award.</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-05">May 2026</time></dt>
+  <dd style="margin: 0;">COLT 2026 accepted our paper on <a href="https://arxiv.org/abs/2606.18520">the geometry of hierarchies</a>.</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-04">Apr 2026</time></dt>
+  <dd style="margin: 0;">ICML 2026 accepted our paper on <a href="https://arxiv.org/abs/2605.16618">robust furthest neighbor search</a>.</dd>
+  <dd style="margin: 0; grid-column: 2;">I received the Summer Fellowship for first-year graduate students.</dd>
+  <dt style="font-weight: 500;"><time datetime="2025-08">Aug 2025</time></dt>
+  <dd style="margin: 0;">I received the First Year CS Department Scholarship at UW–Madison.</dd>
 </dl>
 
 ## Selected Publications
