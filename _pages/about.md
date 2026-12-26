@@ -34,7 +34,7 @@ I am a PhD student in Computer Science at the [University of Wisconsin-Madison](
 
 For example, we developed a [framework for dynamic estimation](https://arxiv.org/abs/2606.23655) that, among other things, lets us track the Hessian spectrum more efficiently during training. In another project, we studied how many dimensions an embedding needs for [hierarchical retrieval](https://arxiv.org/abs/2606.18520), where a search for “dogs” should also turn up articles about poodles.
 
-Clearly, 2026 has been a whirlwind year for theorists! Most of my [earlier work](#publications) was in theoretical computer science. I also dabbled in [AI-assisted number theory](https://arxiv.org/html/2609.24412v1#S1.SS4) during the brief window when it was still clear who was assisting whom. LLMs contributed many of the ideas behind our [new results](https://arxiv.org/html/2610.04993v1#S1.SS3). My coauthors and I checked the arguments and wrote them up. (Back then, we were quite happy with a theorem that didn’t come with a million-dollar prize.)
+Clearly, 2026 has been a whirlwind year for theorists! Most of my [earlier work](#publications) was in theoretical computer science. I also worked on two [AI-assisted number theory](https://arxiv.org/html/2609.24412v1#S1.SS4) projects back when it was still clear who was assisting whom. My coauthors and I checked the arguments and wrote them up. (Back then, we were quite happy with a theorem that didn’t come with a million-dollar prize.)
 
 That was fun, and it convinced me that as models get better at proving theorems, choosing good problems and finding simple, clean arguments will matter even more. I put a lot of care into explaining those arguments, both in my papers and in my talks.
 
@@ -52,12 +52,12 @@ Before coming to Madison, I completed a research master's in Computer Science at
   <dt style="font-weight: 500;"><time datetime="2026-12">Dec 2026</time></dt>
   <dd style="margin: 0;"><a href="https://arxiv.org/abs/2606.23655">Dynamic Estimation of Slowly Varying Sequences</a> <span style="white-space: nowrap;">accepted at ICLR 2027.</span></dd>
   <dt style="font-weight: 500;"><time datetime="2026-11">Nov 2026</time></dt>
-  <dd style="margin: 0;">I passed my qualifying exam!</dd>
+  <dd style="margin: 0;">I passed my qualifying exam! [<a href="{{ '/assets/pdf/qual-2026.pdf' | relative_url }}" aria-label="Slides from my qualifying exam (PDF)">Slides</a>]</dd>
   <dt style="font-weight: 500;"><time datetime="2026-08">Aug 2026</time></dt>
   <dd style="margin: 0;">I attended the <a href="https://dravy.ttic.edu/lamp26.html">LAMP workshop on ML-assisted theory</a> at TTIC.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-07">Jul 2026</time></dt>
   <dd style="margin: 0;">I attended TTIC’s <a href="https://sandeepsilwal.com/SublinearDP">workshop on differential privacy and sublinear algorithms</a>.</dd>
-  <dd style="margin: 0; grid-column: 2;">I gave a talk at <a href="https://learningtheory.org/colt2026/program.html">COLT 2026</a> in San Diego.</dd>
+  <dd style="margin: 0; grid-column: 2;">I gave a talk at <a href="https://learningtheory.org/colt2026/program.html">COLT 2026</a> in San Diego. [<a href="{{ '/assets/pdf/colt-2026.pdf' | relative_url }}" aria-label="Slides from my COLT 2026 talk (PDF)">Slides</a>]</dd>
   <dt style="font-weight: 500;"><time datetime="2026-06">Jun 2026</time></dt>
   <dd style="margin: 0;">I presented a poster at <a href="https://www.midwest-ml.org/2026/">MMLS 2026</a> and received a travel award.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-05">May 2026</time></dt>
