@@ -24,16 +24,26 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}?v=2">
 <script type="module" src="{{ '/assets/js/homepage.js' | relative_url }}"></script>
 
-I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/).
+I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/). Feel free to email me at firstname.lastname@wisc.edu.
 
-Previously, I completed a research master's in Computer Science at the [University of Waterloo](https://uwaterloo.ca/), and I was a math undergraduate at the [Indian Institute of Science, Bangalore](https://iisc.ac.in/).
+**I’m interested in understanding large language models (LLMs) and, more broadly, modern machine learning.** I have a soft spot for problems involving embeddings or geometry and for those with an algorithmic flavour.
+{: .research-interests}
 
-I like to think about problems at the intersection of algorithms and machine learning.
+For example, we developed a [framework for dynamic estimation](https://arxiv.org/abs/2606.23655) that, among other things, lets us track the Hessian spectrum more efficiently during training. In another project, we studied how many dimensions an embedding needs for [hierarchical retrieval](https://arxiv.org/abs/2606.18520), where a search for “dogs” should also turn up articles about poodles.
 
-I am actively looking for **Summer 2027 internships**. Feel free to email me at firstname.lastname@wisc.edu.
+Clearly, 2026 has been a whirlwind year for theorists! Most of my [earlier work](#publications) was in theoretical computer science. I also dabbled in [AI-assisted number theory](https://arxiv.org/html/2609.24412v1#S1.SS4) during the brief window when it was still clear who was assisting whom. LLMs contributed many of the ideas behind our [new results](https://arxiv.org/html/2610.04993v1#S1.SS3). My coauthors and I checked the arguments and wrote them up. (Back then, we were quite happy with a theorem that didn’t come with a million-dollar prize.)
+
+That was fun, and it convinced me that as models get better at proving theorems, choosing good problems and finding simple, clean arguments will matter even more. I put a lot of care into explaining those arguments, both in my papers and in my talks.
+
+I’ve been lucky to work with some wonderful collaborators who’ve taught me a great deal about how to do research and helped shape my taste in problems.
+
+Before coming to Madison, I completed a research master's in Computer Science at the [University of Waterloo](https://uwaterloo.ca/) and studied mathematics at the [Indian Institute of Science, Bangalore](https://iisc.ac.in/).
+
+**I am actively looking for Summer 2027 internships.**
+{: .internship-notice}
 
 ## News
 {: style="scroll-margin-top: 5rem;"}

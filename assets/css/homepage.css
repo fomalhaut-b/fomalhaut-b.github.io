@@ -29,6 +29,17 @@ body.fixed-top-nav {
   flex-shrink: 0;
 }
 
+.research-interests strong,
+.internship-notice strong {
+  font-weight: 500;
+}
+
+.internship-notice {
+  border-inline-start: 3px solid var(--global-theme-color);
+  background: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
+  padding: 0.65rem 1rem;
+}
+
 .publication-heading {
   flex-wrap: wrap;
 }
