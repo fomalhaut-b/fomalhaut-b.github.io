@@ -53,6 +53,8 @@ Before coming to Madison, I completed a research master's in Computer Science at
   <dd style="margin: 0;"><a href="https://arxiv.org/abs/2606.23655">Dynamic Estimation of Slowly Varying Sequences</a> <span style="white-space: nowrap;">accepted at ICLR 2027.</span></dd>
   <dt style="font-weight: 500;"><time datetime="2026-11">Nov 2026</time></dt>
   <dd style="margin: 0;">I passed my qualifying exam! [<a href="{{ '/assets/pdf/qual-2026.pdf' | relative_url }}" aria-label="Slides from my qualifying exam (PDF)">Slides</a>]</dd>
+  <dt style="font-weight: 500;"><time datetime="2026-10">Oct 2026</time></dt>
+  <dd style="margin: 0;">I gave a lightning talk at the SACM Research Symposium.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-08">Aug 2026</time></dt>
   <dd style="margin: 0;">I attended the <a href="https://dravy.ttic.edu/lamp26.html">LAMP workshop on ML-assisted theory</a> at TTIC.</dd>
   <dt style="font-weight: 500;"><time datetime="2026-07">Jul 2026</time></dt>
