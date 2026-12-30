@@ -36,7 +36,7 @@ For example, we developed a [framework for dynamic estimation](https://arxiv.org
 
 Clearly, 2026 has been a whirlwind year for theorists! Most of my [earlier work](#publications) was in theoretical computer science. I also worked on two [AI-assisted number theory](https://arxiv.org/html/2609.24412v1#S1.SS4) projects back when it was still clear who was assisting whom. My coauthors and I checked the arguments and wrote them up. (Back then, we were quite happy with a theorem that didn’t come with a million-dollar prize.)
 
-That was fun, and it convinced me that as models get better at proving theorems, choosing good problems and finding simple, clean arguments will matter even more. I put a lot of care into explaining those arguments, both in my papers and in my talks.
+That was fun, but it convinced me that there’s no going back to the way we used to do theory. For my part, I now work only on problems that arise in practice, often going back and forth between theory and experiments. I also care a lot about choosing good problems, finding simple, clean arguments, and explaining them well in my papers and talks.
 
 I’ve been lucky to work with some wonderful collaborators who’ve taught me a great deal about how to do research and helped shape my taste in problems.
 
