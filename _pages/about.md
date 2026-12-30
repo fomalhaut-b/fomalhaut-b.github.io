@@ -29,7 +29,7 @@ latest_posts:
 
 I am a PhD student in Computer Science at the [University of Wisconsin-Madison](https://www.cs.wisc.edu/), where I am grateful to work with [Sandeep Silwal](https://sandeepsilwal.com/) and [Misha Khodak](https://pages.cs.wisc.edu/~khodak/). Feel free to email me at [prashant.gokhale@wisc.edu](mailto:prashant.gokhale@wisc.edu).
 
-**I study modern machine learning, especially large language models.** I like to build theory around questions that arise in practice. I have a soft spot for problems involving embeddings or geometry and for those with an algorithmic flavour.
+**I study modern machine learning, with a particular interest in the algorithmic challenges of training and using large language models at scale.** I enjoy building theory around questions that arise in practice. I especially like to think about problems involving embeddings or geometry.
 {: .research-interests}
 
 For example, we developed a [framework for dynamic estimation](https://arxiv.org/abs/2606.23655) that, among other things, lets us track the Hessian spectrum more efficiently during training. In another project, we studied how many dimensions an embedding needs for [hierarchical retrieval](https://arxiv.org/abs/2606.18520), where a search for “dogs” should also turn up articles about poodles.
