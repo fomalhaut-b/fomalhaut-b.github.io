@@ -32,11 +32,11 @@ I am a PhD student in Computer Science at the [University of Wisconsin-Madison](
 **I study modern machine learning, with a particular interest in the algorithmic challenges of training and using large language models at scale.** I enjoy building theory around questions that arise in practice. I especially like to think about problems involving embeddings or geometry or with an algorithmic flavor.
 {: .research-interests}
 
-For example, we developed a [framework for dynamic estimation](https://arxiv.org/abs/2606.23655) that, among other things, lets us track the Hessian spectrum more efficiently during training. In another project, we studied how many dimensions an embedding needs for [hierarchical retrieval](https://arxiv.org/abs/2606.18520), where a search for “dogs” should also turn up articles about poodles.
+For example, we developed a [framework for dynamic estimation](https://arxiv.org/abs/2606.23655) that, among other things, lets us track the Hessian spectrum more efficiently during training. In another project, we studied how many dimensions an embedding needs for [hierarchical retrieval](https://arxiv.org/abs/2606.18520), where a search for “dogs” should also turn up articles about poodles. We also worked on [robust approximate furthest neighbor search](https://arxiv.org/abs/2605.16618), showing that queries can be answered in sublinear time even when they depend on earlier answers.
 
 Clearly, 2026 has been a whirlwind year for theorists! Most of my [earlier work](#publications) was in theoretical computer science. I also worked on two [AI-assisted number theory](https://arxiv.org/html/2609.24412v1#S1.SS4) projects back when it was still clear who was assisting whom. My coauthors and I checked the arguments and wrote them up. (Back then, we were quite happy with a theorem that didn’t come with a million-dollar prize.)
 
-That was fun, but it convinced me that there’s no going back to the way we used to do theory. For my part, I now work only on problems that arise in practice, often going back and forth between theory and experiments. I also care a lot about choosing good problems, finding simple, clean arguments, and explaining them well in my papers and talks.
+That was fun, but it convinced me that there’s no going back to the way we used to do theory. These days, I focus on problems that arise in practice, often going back and forth between theory and experiments. I also care a lot about choosing good problems, finding simple, clean arguments, and explaining them well in my papers and talks.
 
 I’ve been lucky to work with some wonderful collaborators who’ve taught me a great deal about how to do research and helped shape my taste in problems.
 
